@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+
+# Raw camera photos (10-26MB each) and large MP4 videos (up to 296MB, exceeding GitHub's 100MB limit)
+# Optimized WebP media (public/media/) and CV PDF (public/PRATHAMESH DEVE_cv.pdf) are tracked cleanly.
+Assets/
